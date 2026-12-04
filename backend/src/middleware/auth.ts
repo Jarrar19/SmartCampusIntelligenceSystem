@@ -56,6 +56,7 @@ export async function authenticate(req: Request, res: Response, next: NextFuncti
         role: true,
         department: true,
         semester: true,
+        prn: true,
         isActive: true,
         isVerified: true,
         tokenVersion: true,
